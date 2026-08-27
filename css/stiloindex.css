@@ -1,0 +1,38 @@
+/* Estilos generales para toda la página */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #2bff00;
+    color: #555;
+}
+
+/* Estilo para la cabecera */
+header {
+    background-color: hsla(3, 100%, 40%, 0);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 2rem;
+    border-spacing: 8px;
+}
+
+/* Estilo para el contenido principal */
+main {
+    padding: 20px;
+    background-color: white;
+    margin: 20px auto;
+    max-width: 800px;
+    border-radius: 8px;
+}
+
+/* Estilo para el pie de página */
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #333;
+    color: white;
+    color: rgb(255, 145, 0);
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
